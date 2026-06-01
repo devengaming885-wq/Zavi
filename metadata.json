@@ -1,0 +1,6 @@
+{
+  "name": "Zavi Global",
+  "description": "Premium About Us page for Zavi Global, a multi-diversified corporate hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
